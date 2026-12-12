@@ -40,6 +40,8 @@ The elevator is a standalone desktop model featuring automatic sliding doors, co
 - Brass threaded inserts.
 - Fasteners.
 
+[Download 3D models on Printables](https://www.printables.com/model/1954204-elevator-with-working-doors)
+
 Most mechanical components were specifically designed for this project and manufactured using 3D printing.
 
 ### Software and Equipment
